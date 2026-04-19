@@ -1,0 +1,200 @@
+@font-face{
+    font-family: "medodica";
+    src: url("MedodicaRegular.otf") format("opentype");
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: grey;
+    font-family: "medodica";
+    font-size: 1.5em;
+}
+header{
+    width: inherit;
+    height: 100px;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    border: 3px lightgrey solid;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+nav{
+    width: inherit;
+    height: 50px;
+    color: white;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border: 3px lightgrey solid;
+    font-size: 1.5em;
+    z-index: 2;
+}
+button:hover{
+    font-weight: bold;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropbtn{
+    border: none;
+    cursor: pointer;
+    background-color: black;
+    color: lightgrey;
+    font: inherit;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    background-color: lightgrey;
+}
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+    font-weight: bold;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown:hover .dropbtn {
+    background-color: lightgrey;
+    color: black;
+}
+content{
+    width: inherit;
+    height: 2000px;
+    background-image: url("bg.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border: 3px lightgrey solid;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-top: none;
+}
+sub{
+    width: 20%;
+    height: fit-content;
+    background-color: rgba(211, 211, 211, 0.75);
+    border: 3px black solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    width: 75%;
+    height: 950px;
+    background-color: rgba(211, 211, 211, 0.75);
+    border: 3px black solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+div{
+    width: auto;
+    height: auto;
+    border: 3px black solid;
+    border-radius: 5px;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: rgb(230, 230, 230);
+}
+.title{
+    height: 50px;
+}
+.fit{
+    width: 100%;
+}
+#clock {
+    font-size: 2em;
+    text-align: center;
+    font-weight: bold;
+}
+.sticky{
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: .3s ease;
+}
+div:hover .overlay {
+    opacity: 1;
+}
+p{
+    font-size: 1.5em;
+}
+.collapsible {
+  color: black;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 1.5em;
+  font-family: inherit;
+  background-color: inherit;
+}
+
+/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+.active, .collapsible:hover {
+    background-color: lightgrey;
+}
+
+/* Style the collapsible content. Note: hidden by default */
+.content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+}
+table, th, td{
+    border: 3px lightgrey solid;
+}
+table{
+    width: 100%;
+}
+.need{
+    background-color:lightsalmon;
+}
+.owned{
+    background-color: aquamarine;
+}
+.optional{
+    background-color: plum;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
